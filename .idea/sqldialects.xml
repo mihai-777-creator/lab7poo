@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/lab6/src/main/resources/db/migration/V1__create_table_categorie.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/lab6/src/main/resources/db/migration/V2__create_table_imbracaminte.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/lab6/src/main/resources/db/migration/V3__create_table_produse_alimentare.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/lab6/src/main/resources/db/migration/V4__create_table_jucarii.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/lab6/src/main/resources/db/migration/V5__create_table_electronice.sql" dialect="PostgreSQL" />
+  </component>
+</project>

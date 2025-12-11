@@ -74,9 +74,9 @@
                 <groupId>org.flywaydb</groupId>
                 <artifactId>flyway-maven-plugin</artifactId>
                 <configuration>
-                    <url>jdbc:postgresql://localhost:5432/library_db</url>
+                    <url>jdbc:postgresql://localhost:5432/magazin</url>
                     <user>postgres</user>
-                    <password>admin</password>
+                    <password>1234</password>
                     <schemas>public</schemas>
                     <locations>
                         <location>filesystem:src/main/resources/db/migration</location>
